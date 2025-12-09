@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WindCaddie - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #0d1a0d 0%, #050a05 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #00C853;
+            margin-bottom: 10px;
+            font-size: 2rem;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #1a1a1a;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        .faq {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .faq h3 {
+            color: #00C853;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        .contact-box {
+            background: linear-gradient(135deg, #00C853 0%, #00a844 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 30px;
+            text-align: center;
+        }
+        .contact-box h2 {
+            color: white;
+            margin-top: 0;
+        }
+        .contact-box a {
+            color: white;
+            font-size: 1.2rem;
+            text-decoration: none;
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 10px 20px;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+        .logo {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        .tip {
+            background: #e8f5e9;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #00C853;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">🏌️‍♂️</div>
+        <h1>WindCaddie Support</h1>
+        <p class="subtitle">Get help with WindCaddie - your golf wind calculator</p>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq">
+            <h3>How do I use WindCaddie?</h3>
+            <p>1. Open the app and allow location access<br>
+               2. Point your phone toward the flag/target<br>
+               3. Enter the distance to the pin<br>
+               4. Read your "playing number" - the wind-adjusted distance</p>
+        </div>
+
+        <div class="faq">
+            <h3>The compass isn't working</h3>
+            <p>Make sure you're using a physical iPhone (compass doesn't work in simulator). If the compass seems inaccurate, move your phone in a figure-8 pattern to calibrate it. Stay away from metal objects and electronics.</p>
+        </div>
+
+        <div class="faq">
+            <h3>The wind data seems wrong</h3>
+            <p>Wind data is fetched from weather stations near your location. Local conditions on the golf course may differ. Use the manual adjustment feature to override if you can see the wind is different from what's shown.</p>
+        </div>
+
+        <div class="faq">
+            <h3>What do the shot types mean?</h3>
+            <p><strong>Low:</strong> Knockdown shot, less affected by wind (0.7x)<br>
+               <strong>Normal:</strong> Standard shot trajectory (1.0x)<br>
+               <strong>High:</strong> High ball flight, more affected by wind (1.3x)</p>
+        </div>
+
+        <div class="faq">
+            <h3>What is "confidence level"?</h3>
+            <p>Confidence shows how reliable the calculation is based on:<br>
+               - Wind consistency (gusty = less confident)<br>
+               - Compass accuracy<br>
+               - How fresh the wind data is</p>
+        </div>
+
+        <div class="faq">
+            <h3>How does elevation affect my shots?</h3>
+            <p>At higher altitudes, the air is thinner and the ball flies farther. WindCaddie adds approximately 2% distance per 1000 meters of elevation.</p>
+        </div>
+
+        <div class="faq">
+            <h3>Can I use WindCaddie without GPS?</h3>
+            <p>Yes! If you deny location access, you can still enter wind speed and direction manually. The compass and calculations will still work.</p>
+        </div>
+
+        <div class="tip">
+            <strong>Pro Tip:</strong> For best results, hold your phone steady and point the top of the phone toward the flag. The green triangle at the top of the compass shows your aim direction.
+        </div>
+
+        <div class="contact-box">
+            <h2>Need More Help?</h2>
+            <p>We're happy to help with any questions or issues!</p>
+            <a href="mailto:support@windcaddie.app">support@windcaddie.app</a>
+        </div>
+    </div>
+</body>
+</html>
