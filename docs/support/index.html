@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tour Caddie - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #0d1a0d 0%, #050a05 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+        h1 {
+            color: #D4AF37;
+            margin-bottom: 10px;
+            font-size: 2rem;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #1a1a1a;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        p {
+            margin-bottom: 15px;
+        }
+        .faq {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .faq h3 {
+            color: #D4AF37;
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        .contact-box {
+            background: linear-gradient(135deg, #D4AF37 0%, #B8962E 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 30px;
+            text-align: center;
+        }
+        .contact-box h2 {
+            color: white;
+            margin-top: 0;
+        }
+        .contact-box a {
+            color: white;
+            font-size: 1.2rem;
+            text-decoration: none;
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 10px 20px;
+            border-radius: 8px;
+            margin-top: 10px;
+        }
+        .logo {
+            font-size: 3rem;
+            margin-bottom: 10px;
+        }
+        .tip {
+            background: #f8f6f0;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #D4AF37;
+            margin: 20px 0;
+        }
+        .feature-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .feature {
+            background: #f9f9f9;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">⛳</div>
+        <h1>Tour Caddie Support</h1>
+        <p class="subtitle">Get help with Tour Caddie - your precision golf wind calculator</p>
+
+        <h2>Key Features</h2>
+        <div class="feature-list">
+            <div class="feature">
+                <div class="feature-icon">🎯</div>
+                <strong>Wind-Adjusted Distances</strong>
+                <p>TrackMan-based calculations</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🌡️</div>
+                <strong>Weather Conditions</strong>
+                <p>Temperature, humidity, UV index</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">📍</div>
+                <strong>Location Forecasts</strong>
+                <p>Check weather for any golf course</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon">🧭</div>
+                <strong>Smart Compass</strong>
+                <p>Point and aim assistance</p>
+            </div>
+        </div>
+
+        <h2>Frequently Asked Questions</h2>
+
+        <div class="faq">
+            <h3>How do I use Tour Caddie?</h3>
+            <p>1. Open the app and allow location access<br>
+               2. Point your phone toward the flag/target<br>
+               3. Enter the distance to the pin (swipe or tap)<br>
+               4. Read your "playing distance" - the wind-adjusted distance</p>
+        </div>
+
+        <div class="faq">
+            <h3>The compass isn't working</h3>
+            <p>Make sure you're using a physical iPhone (compass doesn't work in simulator). If the compass seems inaccurate, move your phone in a figure-8 pattern to calibrate it. Stay away from metal objects and electronics.</p>
+        </div>
+
+        <div class="faq">
+            <h3>The wind data seems wrong</h3>
+            <p>Wind data is fetched from Apple WeatherKit using hyperlocal weather stations. Local conditions on the golf course may differ slightly. Use the manual adjustment feature to override if you can see the wind is different from what's shown.</p>
+        </div>
+
+        <div class="faq">
+            <h3>What do the shot types mean?</h3>
+            <p><strong>Low:</strong> Knockdown shot, less affected by wind (0.7x)<br>
+               <strong>Normal:</strong> Standard shot trajectory (1.0x)<br>
+               <strong>High:</strong> High ball flight, more affected by wind (1.3x)</p>
+        </div>
+
+        <div class="faq">
+            <h3>What are Playing Conditions?</h3>
+            <p>Tour Caddie analyzes wind, temperature, humidity, and precipitation to rate conditions:<br>
+               <strong>Perfect:</strong> Ideal golfing weather<br>
+               <strong>Good:</strong> Minor adjustments needed<br>
+               <strong>Moderate:</strong> Plan for some wind effects<br>
+               <strong>Challenging:</strong> Significant weather impact<br>
+               <strong>Poor:</strong> Consider postponing</p>
+        </div>
+
+        <div class="faq">
+            <h3>How does humidity affect my shots?</h3>
+            <p>Contrary to popular belief, humid air is less dense than dry air, so the ball actually flies slightly farther in humidity. Tour Caddie accounts for this effect in hot, humid conditions.</p>
+        </div>
+
+        <div class="faq">
+            <h3>How does elevation affect my shots?</h3>
+            <p>At higher altitudes, the air is thinner and the ball flies farther. Tour Caddie adds approximately 2% distance per 1000 meters of elevation.</p>
+        </div>
+
+        <div class="faq">
+            <h3>Can I check weather for other locations?</h3>
+            <p>Yes! In the Forecast tab, tap the location picker to search for any golf course or location. You can save favorite locations for quick access.</p>
+        </div>
+
+        <div class="faq">
+            <h3>Can I use Tour Caddie without GPS?</h3>
+            <p>Yes! If you deny location access, you can still enter wind speed and direction manually. The compass and calculations will still work.</p>
+        </div>
+
+        <div class="tip">
+            <strong>Pro Tip:</strong> For best results, hold your phone steady and point it toward the flag. The app calculates wind angle based on your aiming direction vs. the wind direction.
+        </div>
+
+        <div class="contact-box">
+            <h2>Need More Help?</h2>
+            <p>We're happy to help with any questions or issues!</p>
+            <a href="mailto:giovanni.basilico87@gmail.com">giovanni.basilico87@gmail.com</a>
+        </div>
+    </div>
+</body>
+</html>
